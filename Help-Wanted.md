@@ -1,4 +1,4 @@
-We welcome genuine offers of help.  If you can code, design, write, or publicize, please contact us.
+We welcome genuine offers of help.  If you can code, design, write, or publicize, please [contact us](https://github.com/MobileEmergencyCommunicationsProject).
 
 * Coding
     * Port our applications to iPhones and other i-devices
