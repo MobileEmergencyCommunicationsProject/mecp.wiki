@@ -1,6 +1,6 @@
 Welcome to the mecp wiki!
 
-The Mobile Emergency Communications Project makes free software for smart phones. Our applications enable people to communicate under emergency or unusual conditions.
+The [Mobile Emergency Communications Project](https://github.com/MobileEmergencyCommunicationsProject) makes free software for smart phones. Our applications enable people to communicate under emergency or unusual conditions.
 
 We have several projects under development:
 
