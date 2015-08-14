@@ -9,4 +9,4 @@ We have several projects under development:
 1. Data Remanence API and library (libforget.so)
 1. [MANET Suite](https://github.com/MobileEmergencyCommunicationsProject/manetsuite/wiki) 
 
-This project welcomes help!  See our [help wanted](./wiki/Help-Wanted) page.
+This project welcomes help!  See our [[help wanted|Help-Wanted]] page.
